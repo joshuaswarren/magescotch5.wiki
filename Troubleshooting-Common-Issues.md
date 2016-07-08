@@ -1,0 +1,1 @@
+See "Troubleshooting Common Issues" on the main magescotch wiki at https://github.com/joshuaswarren/magescotch/wiki/Troubleshooting-Common-Issues
